@@ -1,0 +1,9 @@
+.addStudent{
+  
+    background-color: #22acd6;
+  border-radius: 15px;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 500px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
