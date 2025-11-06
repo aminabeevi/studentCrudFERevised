@@ -1,1 +1,1 @@
-export const baseUrl="https://studentcrudberevised.onrender.com/"
+export const baseUrl="https://studentcrudberevised.onrender.com"
